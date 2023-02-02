@@ -5,10 +5,7 @@ Spooky (“we” or “us” or “our”) respects the privacy of our users (�
 Personal Information includes your real name, address, email, telephone number, fax number, geographical location, the information you stored on your device, and the information to identify you or other individuals when you use applications, services, or websites.
 Since we do not collect Personal Information, we will not use your Personal Information in any way
 
-### 2. Non-Personal Information
-We may collect other information that cannot be used to identify a specific individual, eg. your nickname. We may also collect the data that you have written in the app. Any data that is backed up, will be collected and stored in our cloud. This information is collected in order to improve the cloud service we provide to you.
-
-### 3. Google Permission
+### 2. Google Permission
 The app may - If you choose to sign in with Google - access your google account basic information such as name, email, profile picture URL. We may also request your Google Drive account access permission to read and write only the folder that we have created from the Application.
 Exclude all stories data, any media uploaded in this fashion will be stored in your Google Drive account as public files.
 
